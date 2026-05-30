@@ -1,0 +1,119 @@
+[
+  {
+    "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+    "labels": ["wrapped-eth", "major-contract"],
+    "source": "ethsight-default",
+    "riskLevel": "unknown",
+    "metadata": {
+      "name": "Wrapped Ether"
+    }
+  },
+  {
+    "address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+    "labels": ["stablecoin", "major-contract"],
+    "source": "ethsight-default",
+    "riskLevel": "unknown",
+    "metadata": {
+      "name": "Tether USD"
+    }
+  },
+  {
+    "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "labels": ["stablecoin", "major-contract"],
+    "source": "ethsight-default",
+    "riskLevel": "unknown",
+    "metadata": {
+      "name": "USD Coin"
+    }
+  },
+  {
+    "address": "0x00000000219ab540356cBB839Cbe05303d7705Fa",
+    "labels": ["staking", "major-contract"],
+    "source": "ethsight-default",
+    "riskLevel": "unknown",
+    "metadata": {
+      "name": "Ethereum Beacon Deposit Contract"
+    }
+  },
+  {
+    "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+    "labels": ["permit2", "major-contract"],
+    "source": "ethsight-default",
+    "riskLevel": "unknown",
+    "metadata": {
+      "name": "Uniswap Permit2"
+    }
+  },
+  {
+    "address": "0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D",
+    "labels": ["uniswap", "dex-router", "major-contract"],
+    "source": "ethsight-default",
+    "riskLevel": "unknown",
+    "metadata": {
+      "name": "Uniswap V2 Router"
+    }
+  },
+  {
+    "address": "0xE592427A0AEce92De3Edee1F18E0157C05861564",
+    "labels": ["uniswap", "dex-router", "major-contract"],
+    "source": "ethsight-default",
+    "riskLevel": "unknown",
+    "metadata": {
+      "name": "Uniswap V3 SwapRouter"
+    }
+  },
+  {
+    "address": "0x68b3465833fb72A70ecDF485E0e4C7bD8665Fc45",
+    "labels": ["uniswap", "dex-router", "major-contract"],
+    "source": "ethsight-default",
+    "riskLevel": "unknown",
+    "metadata": {
+      "name": "Uniswap SwapRouter02"
+    }
+  },
+  {
+    "address": "0x1111111254EEB25477B68fb85Ed929f73A960582",
+    "labels": ["1inch", "dex-router", "major-contract"],
+    "source": "ethsight-default",
+    "riskLevel": "unknown",
+    "metadata": {
+      "name": "1inch Aggregation Router"
+    }
+  },
+  {
+    "address": "0x1111111254fb6c44bac0bed2854e76f90643097d",
+    "labels": ["1inch", "dex-router", "major-contract"],
+    "source": "ethsight-default",
+    "riskLevel": "unknown",
+    "metadata": {
+      "name": "1inch Legacy Router"
+    }
+  },
+  {
+    "address": "0xd9e1cE17f2641f24aE83637ab66a2cca9C378B9F",
+    "labels": ["sushiswap", "dex-router", "major-contract"],
+    "source": "ethsight-default",
+    "riskLevel": "unknown",
+    "metadata": {
+      "name": "SushiSwap Router"
+    }
+  },
+  {
+    "address": "0xDef1C0ded9bec7F1a1670819833240f027b25EfF",
+    "labels": ["0x", "dex-router", "major-contract"],
+    "source": "ethsight-default",
+    "riskLevel": "unknown",
+    "metadata": {
+      "name": "0x Exchange Proxy"
+    }
+  },
+  {
+    "address": "0xC92E8bdf79f0507f65a392b0ab4667716BFE0110",
+    "labels": ["cow-protocol", "dex-router", "major-contract"],
+    "source": "ethsight-default",
+    "riskLevel": "unknown",
+    "metadata": {
+      "name": "Gnosis CoW Protocol Vault Relayer"
+    }
+  }
+]

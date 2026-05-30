@@ -1,0 +1,39 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ethsight
+      POSTGRES_PASSWORD: ethsight
+      POSTGRES_DB: ethsight
+    ports:
+      - "5432:5432"
+    volumes:
+      - ethsight_pg:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/001-init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ethsight -d ethsight"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  ethsight:
+    build: .
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      ETHSIGHT_DATABASE_URL: postgres://ethsight:ethsight@postgres:5432/ethsight
+      ETHSIGHT_RPC_URL: ${ETHSIGHT_RPC_URL:-}
+      ETHERSCAN_API_KEY: ${ETHERSCAN_API_KEY:-}
+      COINGECKO_API_KEY: ${COINGECKO_API_KEY:-}
+      ETHSIGHT_AI_PROVIDER: ${ETHSIGHT_AI_PROVIDER:-none}
+      ETHSIGHT_AI_MODEL: ${ETHSIGHT_AI_MODEL:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    volumes:
+      - ./data:/app/data:ro
+      - ./reports:/reports
+    command: ["config"]
+
+volumes:
+  ethsight_pg:
